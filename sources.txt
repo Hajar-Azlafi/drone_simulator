@@ -1,0 +1,11 @@
+src/main/java/com/drone/simulator/Main.java
+src/main/java/com/drone/simulator/basic/BasicSimulator.java
+src/main/java/com/drone/simulator/concurrent/ConcurrentSimulator.java
+src/main/java/com/drone/simulator/concurrent/DisplayWorker.java
+src/main/java/com/drone/simulator/concurrent/DroneWorker.java
+src/main/java/com/drone/simulator/model/Drone.java
+src/main/java/com/drone/simulator/model/SimulatorMap.java
+src/main/java/com/drone/simulator/network/DroneClient.java
+src/main/java/com/drone/simulator/network/DroneServer.java
+src/main/java/com/drone/simulator/network/ServerConnectionHandler.java
+src/main/java/com/drone/simulator/utils/FileConfigReader.java
